@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Una carta para ti</title>
+<style>
+  :root{
+    --fondo:#f9f4e8;
+    --carta:#fffdf7;
+    --acento:#6b4f36;
+    --boton:#8b5cf6;
+    --boton-hover:#6d28d9;
+  }
+  body {
+    background: var(--fondo);
+    font-family: "Georgia", serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+  }
+  .carta {
+    background: var(--carta);
+    width: 94%;
+    max-width: 720px;
+    margin: 24px 0;
+    padding: 34px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    border: 1px solid #e7dfcf;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: var(--acento);
+  }
+  p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #4d3b27;
+    text-align: justify;
+    margin: 12px 0;
+  }
+  .verso {
+    font-style: italic;
+    text-align: center;
+    margin: 18px 0;
+    color: var(--acento);
+  }
+  .video-box { margin-top: 20px; text-align: center; }
+  iframe { width:100%; height:360px; border-radius:8px; border: none; }
+  .acciones { text-align:center; margin-top:22px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .boton {
+    background: var(--boton);
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Georgia", serif;
+    text-decoration: none;
+    display:inline-block;
+  }
+  .boton:hover { background: var(--boton-hover); }
+  .secundario {
+    background: transparent;
+    color: var(--acento);
+    border: 2px solid #e7dfcf;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+  }
+  @media (max-width:600px){
+    iframe { height:210px; }
+    p{ font-size:16px; }
+  }
+</style>
+</head>
+<body>
+  <div class="carta">
+    <h1>💌 Para ti…</h1>
+
+    <p>
+      He querido decirte esto desde hace tiempo.  
+      Fue un camino lento, tierno y, a veces, con miedo —pero siempre con cariño.
+      Esta carta es una forma de nombrarlo desde la sinceridad, y la verdad es que contigo aprendi demasiado, aprendi a amar, aprendi a ser paciente porque lo bueno a veces tarda y que no siempre se nesecita darle un nombre a algo pues sabes que existe, aun recuedo la palabra inefable y a veces siento que esto es un hermoso sueño pero despierto y es una bella reaidad, sabes que a veces tenemos momentos donde nuestros demonios atacan pero juntas logramos vencerlos, una canción que ronda mucho por mi cabeza es "end game" porque no quiero ser otra detus exes que ya no quieres ver, quiero que solo seamos tu y yo como ha pasado en estos meses, dejame entrar por completo a tu vida y vivamos juntas hasta casarnos de verdad y hacernos viejitas preparandonos para conocernos en otra vida, no pensemos mucho en ello ahora, disfrutemos el presente, te amo y siempre lo haré, no diré mucho más porque viene en la carta, solo... ahora se que es dificil tener a alguien que amas lejos de ti, querer abrazarte de verdad y no poder, no importa a cuantos kilometros estemos, yo estare siempre para ti y espero y sueño con el dia en que de verdad te tenga en mis brazos y pueda abrazarte y besarte como he soñado por tanto tiempo, me gusta pensar que sientes  lo mismo, sabes que nunca te voy a presionar a nada, pero esta vez siento que en verdad es el momento para hacerte esta pregunta 
+    </p>
+<p>
+            Gracias por acompañarme en estos 6 meses hechos de tiempo, calma y sinceridad,
+            por caminar conmigo incluso antes de que lo llamáramos “algo”
+            Esta carta es solo un recordatorio de eso que ya somos, incluso sin nombre, cada dia esto más 
+            orgullosa de ser tuya, te amo
+
+</p>
+
+    <p class="verso">
+      “El amor es paciente, es bondadoso, todo lo cree, todo lo espera, todo lo soporta”  
+    </p>
+
+    <p>
+      Te dejé un video pensado para ti. Cuando termines de verlo, tengo una pregunta que hacerte, te veo en messenger.
+    </p>
+
+ <a href="https://youtu.be/tAD4LzRi4sM" target="_blank">
+    <button>Ver el video 💜</button>
+</a>
+
+    <div class="acciones">
+      <!-- Botón que abre Messenger directo al chat (tu usuario ya insertado) -->
+      <a class="boton" id="botMessenger" href="https://m.me/61576670348134" target="_blank" rel="noopener">
+        Responder por Messenger 💬
+      </a>
+        </div>
+<script>
+  // Pequeña mejora: si la ventana abre con bloqueos, sugerimos copiar el enlace.
+  document.getElementById('botMessenger').addEventListener('click', function(e){
+    // el comportamiento normal es abrir https://m.me/ID en nueva pestaña
+    // No se requiere código adicional, pero dejamos esto por si quieres personalizar.
+  });
+</script>
+</body>
+</html>
